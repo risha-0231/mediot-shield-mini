@@ -12,6 +12,8 @@ $ mediot run --scripted --inject PM-01:exfiltration@300 --inject VT-03:sensor_sp
 [t= 340] VT-03  trust  37.0  SUSPICIOUS Sensor reading steadily rising (CUSUM)
 ```
 
+![Dashboard](docs/dashboard.png)
+
 ## Quick start
 
 ```bash
