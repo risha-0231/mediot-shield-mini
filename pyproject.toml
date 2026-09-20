@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediot-shield-mini"
+version = "0.1.0"
+description = "Mini MedIoT Shield: trust scores for simulated medical IoT telemetry (Isolation Forest, KL-divergence, CUSUM, XGBoost, SHAP)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "shap>=0.45",
+    "joblib>=1.3",
+    "streamlit>=1.40",
+    "altair>=5.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+mediot = "mediot_shield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mediot_shield*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

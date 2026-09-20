@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets and local config
+.env
+.env.*
+
+# Generated artifacts (recreate with `mediot train` / `mediot simulate`)
+models/*.joblib
+telemetry*.csv
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
