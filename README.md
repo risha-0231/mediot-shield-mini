@@ -56,7 +56,7 @@ a device-specific sensor reading (heart rate, flow rate, SpO2, ...) and response
 | `benign_sync` | short harmless traffic burst (label 0, a hard negative) | none, should not alert |
 
 **Detectors** (`mediot_shield/detectors.py`). Each device first learns its own normal for 200 ticks. After that:
-- **Isolation Forest** scores the current reading plus window mean/std of every signal (unsupervised, fitted only on clean behaviour).
+- **Isolation Forest** scores the current reading plus window mean/std of every signal ( unsupervised, fitted only on clean behavior ).
 - **KL-divergence** compares the last 50 readings of each signal with that device's baseline distribution.
 - **CUSUM** accumulates small deviations in each direction, capped so recovery after an attack stays quick.
 
