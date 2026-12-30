@@ -81,7 +81,7 @@ Severity bands: Trusted ≥ 80, Watch ≥ 60, Suspicious ≥ 35, Critical below 
 
 ## Results
 
-From `mediot evaluate` (held-out seed 9000, 6 devices, 3000 ticks, 14,491 scored ticks):
+From `mediot evaluate` ( held-out seed 9000, 6 devices, 3000 ticks, 14,491 scored ticks):
 
 ```
 Alert rule: trust < 60
